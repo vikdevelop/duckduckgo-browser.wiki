@@ -1,4 +1,3 @@
-<body>
-<h1>Welcome</h1>
-<p>This is DDG Browser wiki.</p>
-</body>
+# Welcome to wiki for DDG Browser
+Below is a list of help articles (updated continuously):
+* [Navigation](https://github.com/vikdevelop/duckduckgo-browser/wiki/Navigation)
